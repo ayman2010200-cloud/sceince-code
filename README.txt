@@ -32,6 +32,6 @@ This package is a static-site snapshot based on the currently published public s
 
 
 Basic access gate added
-- Visitors must enter their name and the generated shared code before the homepage, lesson pages, or quiz page becomes visible. Any of 15 different shared codes is accepted. A successful entry stays unlocked in that browser for 12 hours.
+- The homepage and unit/lesson listings are visible without a code. A student is prompted for their name and the generated shared code when opening a gated lesson or the quiz page. Any of 15 different shared codes is accepted. A successful entry stays unlocked in that browser for 12 hours, so other gated content can be opened during that period without re-entering the code.
 - Successful entries send the student name, code number (not the code), and time to the confirmed owner email through FormSubmit. The first use may require confirming the recipient address from FormSubmit's email.
 - This is a basic front-end gate, not secure authentication: the site is static and determined users can bypass the screen or access public files. For real protection, serve content behind server-side authentication.
